@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.snapshot.json
+*.report.json
+.DS_Store
+spec/
+VALIDATION_REPORT.md
+BUILD_STATUS.md
+TEST_RESULTS.md
+DECISION_LOG.md
+BEGINNER_BUILD_NOTES.md
+UI_REVIEW.md

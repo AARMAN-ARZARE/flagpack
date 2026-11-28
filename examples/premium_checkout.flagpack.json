@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "feature": "premium_checkout",
+  "source": {
+    "project": "flagpack-demo",
+    "environment": "Development",
+    "flagsmith_version": "2.295.2"
+  },
+  "default": {
+    "enabled": false,
+    "value": "legacy"
+  },
+  "overrides": [
+    {
+      "segment": "premium",
+      "priority": 0,
+      "enabled": true,
+      "value": "modern"
+    },
+    {
+      "segment": "staff",
+      "priority": 1,
+      "enabled": true,
+      "value": "modern"
+    }
+  ],
+  "personas": [
+    {
+      "id": "flagpack-demo-premium",
+      "traits": {
+        "plan": "premium"
+      },
+      "expected": {
+        "enabled": true,
+        "value": "modern"
+      }
+    },
+    {
+      "id": "flagpack-demo-free",
+      "traits": {
+        "plan": "free"
+      },
+      "expected": {
+        "enabled": false,
+        "value": "legacy"
+      }
+    },
+    {
+      "id": "flagpack-demo-staff",
+      "traits": {
+        "role": "staff"
+      },
+      "expected": {
+        "enabled": true,
+        "value": "modern"
+      }
+    }
+  ]
+}
