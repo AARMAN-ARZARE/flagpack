@@ -5,7 +5,7 @@
 FlagPack packages a Flagsmith feature flag's configuration alongside synthetic persona expectations, previews destination differences, applies supported updates to a disposable `QA` environment, and verifies live evaluation outcomes through Flagsmith itself.
 
 ![Python 3.14](https://img.shields.io/badge/Python-3.14.10-3776AB?logo=python&logoColor=white)
-![Flagsmith 2.295.2](https://img.shields.io/badge/Flagsmith-2.295.2%20(pinned)-6633FF)
+![Flagsmith 2.295.2](https://img.shields.io/badge/Flagsmith-2.295.2%20%28pinned%29-6633FF)
 ![Streamlit 1.67](https://img.shields.io/badge/Streamlit-1.67.0-FF4B4B?logo=streamlit&logoColor=white)
 ![Unit Tests](https://img.shields.io/badge/Unit%20Tests-27%20passed-10B981)
 ![Live Integration](https://img.shields.io/badge/Live%20Integration-2%20passed-10B981)
