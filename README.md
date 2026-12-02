@@ -11,7 +11,7 @@ FlagPack packages a Flagsmith feature flag's configuration alongside synthetic p
 ![Live Integration](https://img.shields.io/badge/Live%20Integration-2%20passed-10B981)
 ![License: MIT](https://img.shields.io/badge/License-MIT-14B8A6)
 
-> **Demo Video:** *[Demo Video Link — To Be Added After Recording]*
+> **Demo Video:** [Watch the 2-Minute FlagPack Demo on Loom](https://www.loom.com/share/ab518f41e36e406b97bd246054b0385a)
 
 ![FlagPack Verification Hero — Before vs. After QA Persona Evaluation](docs/assets/verify_hero.png)
 
